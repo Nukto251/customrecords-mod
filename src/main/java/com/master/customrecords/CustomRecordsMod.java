@@ -15,5 +15,6 @@ public class CustomRecordsMod implements ModInitializer {
 		LOGGER.info("Initializing Custom Records for the Master");
 		ModSounds.registerSounds();
 		ModItems.registerModItems();
+		// Creative tab is registered statically in ModItems
 	}
 }

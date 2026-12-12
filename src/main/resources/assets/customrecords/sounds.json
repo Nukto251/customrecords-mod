@@ -6,13 +6,5 @@
 				"stream": true
 			}
 		]
-	},
-	"custom_disc_2": {
-		"sounds": [
-			{
-				"name": "customrecords:custom_disc_2",
-				"stream": true
-			}
-		]
 	}
 }
