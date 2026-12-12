@@ -1,6 +1,5 @@
 {
-	"item.customrecords.custom_disc_1": "8Bit STL",
-	"jukebox_song.customrecords.custom_disc_1": "8Bit STL - Лучший концерт",
-	"item.customrecords.custom_disc_2": "Custom Disc 2",
-	"jukebox_song.customrecords.custom_disc_2": "Artist - Song Title 2"
+	"item.customrecords.custom_disc": "8Bit STL",
+	"jukebox_song.customrecords.custom_disc_1": "8Bit STL",
+	"itemGroup.customrecords.custom_records": "Custom Records"
 }
